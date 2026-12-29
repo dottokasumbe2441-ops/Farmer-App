@@ -25,6 +25,7 @@ class _MyhomePageState extends State<MyhomePage> {
           
            ),
            SizedBox(height: 20,),
+           //product card
            AllHotPost()
       
            
