@@ -1,4 +1,5 @@
 import 'package:farmerapp/homepages/all_hot_post.dart';
+import 'package:farmerapp/homepages/all_post_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MyhomePage extends StatefulWidget {
@@ -25,10 +26,14 @@ class _MyhomePageState extends State<MyhomePage> {
           
            ),
            SizedBox(height: 20,),
-           //product card
-           AllHotPost()
-      
-           
+           AllHotPost(),
+           SizedBox(height: 50,),
+           Padding(
+             padding: const EdgeInsets.symmetric(horizontal: 20),
+             child: Text('Recommend for you', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),),
+           ),
+           SizedBox(height: 20,),
+           AllPostCard()    
         ],
       ),
     );
