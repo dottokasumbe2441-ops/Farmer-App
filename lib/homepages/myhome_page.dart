@@ -4,7 +4,8 @@ import 'package:farmerapp/homepages/botton_nav.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MyhomePage extends StatefulWidget {
-  const new({super.key});
+  const new({super.key, required this.userInfomation});
+  final List userInfomation;
 
   @override
   State<MyhomePage> createState() => _MyhomePageState();
@@ -34,7 +35,7 @@ class _MyhomePageState extends State<MyhomePage> {
           children: [
              Padding(
                padding: const EdgeInsets.symmetric(horizontal: 15),
-               child: Text('Welcome guest!', style: TextStyle(
+               child: Text(widget.userInfomation.isEmpty ? "welcome Gest" : "welcome ${widget.userInfomation[0]}", style: TextStyle(
                   fontSize: 20,
                   color: const Color.fromARGB(174, 0, 0, 0),
                   fontWeight: FontWeight.bold
